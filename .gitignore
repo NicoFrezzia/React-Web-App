@@ -1,0 +1,14 @@
+# React dependencies
+node_modules/
+
+# Build folder
+build/
+
+# Mac system files
+.DS_Store
+
+# Environment variables
+.env
+
+# npm log files
+npm-debug.log*
